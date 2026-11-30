@@ -103,3 +103,4 @@ Si se guardan plantillas parciales de los recursos luego hay problemas de depend
 Faltan apuntes
 ## 26/11/2026
 
+## 30/11/2026
