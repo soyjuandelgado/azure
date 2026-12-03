@@ -130,6 +130,11 @@ preparación:
 
 para mostrar las certificaciones oficiales: [credly](https://info.credly.com/)
 
+**Webs de preguntas**
+www.examcollection.com
+Baterías de preguntas baratas: examprepper.com
+examtopics.com: más caro pero actualizadas
 
-
+Cursos subvencionados
+210h en consorci.pue.es
 
