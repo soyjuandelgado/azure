@@ -104,3 +104,32 @@ Faltan apuntes
 ## 26/11/2026
 
 ## 30/11/2026
+
+## 03/12/2026
+
+30/06/2027 para certificarnos
+
+online o en pue
+proctolización pearson (ingles)
+
+50min de examen
+instrucciones
+hay practice test
+10000 partners de Microsoft en España
+2000 en Cataluña
+exam.pue.es/help
+
+126€ + IVA - se pueden usar los dos intentos en el mismo si es necesario
+76€ + IVA
+
+se renuevan por versión
+
+preparación:
+- fundamentals: 1 semana
+- associate: 2-4 semanas
+
+para mostrar las certificaciones oficiales: [credly](https://info.credly.com/)
+
+
+
+

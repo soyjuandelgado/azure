@@ -86,7 +86,7 @@
             }
           }
         ],
-        "currentTab": 3
+        "currentTab": 4
       }
     ],
     "direction": "vertical"
@@ -252,8 +252,9 @@
       "bases:Crear nueva base": false
     }
   },
-  "active": "898f4ca25a469bd8",
+  "active": "4db139bc2ec9f3ea",
   "lastOpenFiles": [
+    "AI-103T00/AI-103T00.md",
     "Pasted image 20261202095015.png",
     "Pasted image 20261202094920.png",
     "Pasted image 20261202094900.png",
@@ -264,10 +265,8 @@
     "Pasted image 20261202094236.png",
     "Pasted image 20261202094152.png",
     "Pasted image 20261202094054.png",
-    "Pasted image 20261202094019.png",
     "AI-103T00/Imagenes",
     "notas.md",
-    "AI-103T00/AI-103T00.md",
     "a.md",
     "AI-200/Ejercicios/Ejercicio_2.md",
     "AI-103T00/Contenido/AI-103T00_Conclusion.pdf",
